@@ -4,7 +4,7 @@ def subtract(x, y): return x - y
 def multiply(x, y): return x * y
 def divide(x, y): return x / y if y != 0 else "Error! Division by zero."
 
-def calculator(): 
+def calculator():
     print("--- Python Calculator ---")
     while True:
         print("\nSelect: 1.Add, 2.Sub, 3.Mul, 4.Div, 5.Exit")
